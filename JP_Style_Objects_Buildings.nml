@@ -11,7 +11,7 @@ grf {
     name:                   string(STR_GRF_NAME);
     desc:                   string(STR_GRF_DESCRIPTION);
      url:                   string(STR_GRF_URL);
-    version:                420;
+    version:                421;
     min_compatible_version: 1;
 }
 template template_flat_low_building(x,y,filename) {
@@ -18206,6 +18206,1434 @@ item (FEAT_OBJECTS, Medium_House_Shop_14, 213) {
         default: switch_Medium_House_Shop_14_object;
         purchase: switch_Medium_House_Shop_14_purchase;
         additional_text: switch_add_text_Medium_House_Shop_14;
+      }
+}
+////medium 15
+//spritesets with 4 directions, snow-version and the purchase-menu
+spriteset (spriteset_Medium_House_Shop_15_t1) {
+     template_3x3_4views_t1(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t1, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t1(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t2) {
+     template_3x3_4views_t2(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t2, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t2(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t3) {
+     template_3x3_4views_t3(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t3, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t3(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t4) {
+     template_3x3_4views_t4(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t4, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t4(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t5) {
+     template_3x3_4views_t5(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t5, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t5(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t6) {
+     template_3x3_4views_t6(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t6, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t6(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t7) {
+     template_3x3_4views_t7(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t7, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t7(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t8) {
+     template_3x3_4views_t8(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t8, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t8(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t9) {
+     template_3x3_4views_t9(0,0,"gfx/template_3x3_4views_001_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t9, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t9(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+
+spriteset (spriteset_Medium_House_Shop_15_t1_snow) {
+     template_3x3_4views_t1(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t1_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t1(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t2_snow) {
+     template_3x3_4views_t2(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t2_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t2(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t3_snow) {
+     template_3x3_4views_t3(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t3_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t3(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t4_snow) {
+     template_3x3_4views_t4(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t4_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t4(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t5_snow) {
+     template_3x3_4views_t5(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t5_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t5(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t6_snow) {
+     template_3x3_4views_t6(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t6_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t6(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t7_snow) {
+     template_3x3_4views_t7(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t7_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t7(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t8_snow) {
+     template_3x3_4views_t8(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t8_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t8(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_t9_snow) {
+     template_3x3_4views_t9(0,0,"gfx/template_3x3_4views_001_SNOW_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_t9_snow, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_t9(0,0,"gfx/Medium_House_Shop_15_snow.png")
+}
+
+spriteset (spriteset_Medium_House_Shop_15_PURCHASE) {
+     template_3x3_4views_purchase(0,0,"gfx/template_3x3_4views_001_PURCHASE_8.png")
+}
+alternative_sprites (spriteset_Medium_House_Shop_15_PURCHASE, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "") {
+    template_3x3_4views_purchase(0,0,"gfx/Medium_House_Shop_15.png")
+}
+
+
+
+//View_1
+spritelayout spritelayout_Medium_House_Shop_15_t1_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t1(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t1_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t2_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t2(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t2_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t3_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t3(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t3_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t4_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t4(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t4_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t5_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t5(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }	
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t5_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t6_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t6(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t6_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t7_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t7(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t7_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t8_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t8(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t8_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t9_view1 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t9(0);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t9_snow(0);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_view1_purchase {
+	ground {
+        sprite: GROUNDSPRITE_NORMAL;
+	}
+	building {
+		sprite: spriteset_Medium_House_Shop_15_PURCHASE(0);
+		xoffset: 0; //from NE edge
+                yoffset: 0; //from NW edge
+                zoffset: 0;
+                xextent: 16;
+                yextent: 16;
+                zextent: 16;
+	}
+}
+
+//View_2
+spritelayout spritelayout_Medium_House_Shop_15_t1_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t1(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t1_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t2_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t2(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t2_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t3_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t3(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t3_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t4_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t4(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t4_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t5_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t5(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }	
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t5_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t6_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t6(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t6_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t7_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t7(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t7_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t8_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t8(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t8_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t9_view2 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t9(1);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t9_snow(1);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_view2_purchase {
+	ground {
+        sprite: GROUNDSPRITE_NORMAL;
+	}
+	building {
+		sprite: spriteset_Medium_House_Shop_15_PURCHASE(1);
+		xoffset: 0; //from NE edge
+                yoffset: 0; //from NW edge
+                zoffset: 0;
+                xextent: 16;
+                yextent: 16;
+                zextent: 16;
+	}
+}
+
+
+//View_3
+spritelayout spritelayout_Medium_House_Shop_15_t1_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t1(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t1_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t2_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t2(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t2_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t3_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t3(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t3_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t4_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t4(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t4_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t5_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t5(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }	
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t5_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t6_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t6(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t6_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t7_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t7(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t7_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t8_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t8(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t8_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t9_view3 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t9(2);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t9_snow(2);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+
+spritelayout spritelayout_Medium_House_Shop_15_view3_purchase {
+	ground {
+        sprite: GROUNDSPRITE_NORMAL;
+	}
+	building {
+		sprite: spriteset_Medium_House_Shop_15_PURCHASE(2);
+		xoffset: 0; //from NE edge
+                yoffset: 0; //from NW edge
+                zoffset: 0;
+                xextent: 16;
+                yextent: 16;
+                zextent: 16;
+	}
+}
+
+
+//View_4
+spritelayout spritelayout_Medium_House_Shop_15_t1_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t1(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t1_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t2_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t2(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t2_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t3_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t3(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t3_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t4_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t4(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t4_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t5_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t5(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }	
+
+building {
+        sprite: spriteset_Medium_House_Shop_15_t5_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+	
+spritelayout spritelayout_Medium_House_Shop_15_t6_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t6(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t6_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t7_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t7(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t7_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t8_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t8(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t8_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_t9_view4 {
+    ground {
+      // normal ground sprite - always draw
+      sprite: LOAD_TEMP(0) + LOAD_TEMP(1);
+   }
+    
+    building {
+        sprite: spriteset_Medium_House_Shop_15_t9(3);
+        hide_sprite: nearby_tile_height(0, 0) >= snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+	building {
+        sprite: spriteset_Medium_House_Shop_15_t9_snow(3);
+        hide_sprite: nearby_tile_height(0, 0) < snowline_height;
+        xoffset: 0; //from NE edge
+        yoffset: 0; //from NW edge
+        zoffset: 0;
+        xextent: 16;
+        yextent: 16;
+        zextent: 16;
+    }
+
+}
+
+spritelayout spritelayout_Medium_House_Shop_15_view4_purchase {
+	ground {
+        sprite: GROUNDSPRITE_NORMAL;
+	}
+	building {
+		sprite: spriteset_Medium_House_Shop_15_PURCHASE(3);
+		xoffset: 0; //from NE edge
+                yoffset: 0; //from NW edge
+                zoffset: 0;
+                xextent: 16;
+                yextent: 16;
+                zextent: 16;
+	}
+}
+
+
+//select correct sprites for position of the tiles for the four views
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_position_view1, relative_pos) {
+	relative_coord(0, 0): spritelayout_Medium_House_Shop_15_t1_view1;
+	relative_coord(0, 1): spritelayout_Medium_House_Shop_15_t2_view1;
+	relative_coord(0, 2): spritelayout_Medium_House_Shop_15_t3_view1;
+	relative_coord(1, 0): spritelayout_Medium_House_Shop_15_t4_view1;
+	relative_coord(1, 1): spritelayout_Medium_House_Shop_15_t5_view1;
+	relative_coord(1, 2): spritelayout_Medium_House_Shop_15_t6_view1;
+	relative_coord(2, 0): spritelayout_Medium_House_Shop_15_t7_view1;
+	relative_coord(2, 1): spritelayout_Medium_House_Shop_15_t8_view1;
+	relative_coord(2, 2): spritelayout_Medium_House_Shop_15_t9_view1;
+
+    spritelayout_Medium_House_Shop_15_t1_view1;
+    }
+
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_position_view2, relative_pos) {
+	relative_coord(0, 0): spritelayout_Medium_House_Shop_15_t1_view2;
+	relative_coord(0, 1): spritelayout_Medium_House_Shop_15_t2_view2;
+	relative_coord(0, 2): spritelayout_Medium_House_Shop_15_t3_view2;
+	relative_coord(1, 0): spritelayout_Medium_House_Shop_15_t4_view2;
+	relative_coord(1, 1): spritelayout_Medium_House_Shop_15_t5_view2;
+	relative_coord(1, 2): spritelayout_Medium_House_Shop_15_t6_view2;
+	relative_coord(2, 0): spritelayout_Medium_House_Shop_15_t7_view2;
+	relative_coord(2, 1): spritelayout_Medium_House_Shop_15_t8_view2;
+	relative_coord(2, 2): spritelayout_Medium_House_Shop_15_t9_view2;
+
+    spritelayout_Medium_House_Shop_15_t1_view2;
+    }
+
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_position_view3, relative_pos) {
+	relative_coord(0, 0): spritelayout_Medium_House_Shop_15_t1_view3;
+	relative_coord(0, 1): spritelayout_Medium_House_Shop_15_t2_view3;
+	relative_coord(0, 2): spritelayout_Medium_House_Shop_15_t3_view3;
+	relative_coord(1, 0): spritelayout_Medium_House_Shop_15_t4_view3;
+	relative_coord(1, 1): spritelayout_Medium_House_Shop_15_t5_view3;
+	relative_coord(1, 2): spritelayout_Medium_House_Shop_15_t6_view3;
+	relative_coord(2, 0): spritelayout_Medium_House_Shop_15_t7_view3;
+	relative_coord(2, 1): spritelayout_Medium_House_Shop_15_t8_view3;
+	relative_coord(2, 2): spritelayout_Medium_House_Shop_15_t9_view3;
+
+    spritelayout_Medium_House_Shop_15_t1_view3;
+    }
+
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_position_view4, relative_pos) {
+	relative_coord(0, 0): spritelayout_Medium_House_Shop_15_t1_view4;
+	relative_coord(0, 1): spritelayout_Medium_House_Shop_15_t2_view4;
+	relative_coord(0, 2): spritelayout_Medium_House_Shop_15_t3_view4;
+	relative_coord(1, 0): spritelayout_Medium_House_Shop_15_t4_view4;
+	relative_coord(1, 1): spritelayout_Medium_House_Shop_15_t5_view4;
+	relative_coord(1, 2): spritelayout_Medium_House_Shop_15_t6_view4;
+	relative_coord(2, 0): spritelayout_Medium_House_Shop_15_t7_view4;
+	relative_coord(2, 1): spritelayout_Medium_House_Shop_15_t8_view4;
+	relative_coord(2, 2): spritelayout_Medium_House_Shop_15_t9_view4;
+    spritelayout_Medium_House_Shop_15_t1_view4;
+    }
+
+//decide spritelayout for each of the 4 direction
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_view, view) {
+    1:  switch_Medium_House_Shop_15_position_view2;
+    2:  switch_Medium_House_Shop_15_position_view3;
+    3:  switch_Medium_House_Shop_15_position_view4;
+    switch_Medium_House_Shop_15_position_view1;
+}
+
+//calculate ground sprite for object
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_object, [
+    STORE_TEMP(GROUNDSPRITE_NORMAL, 1),
+    STORE_TEMP( (nearby_tile_terrain_type(0,0) == TILETYPE_DESERT) * GROUNDSPRITE_DESERT, 1),
+    STORE_TEMP( LOAD_TEMP(1) + (LOAD_TEMP(1) == 0) * 4512 * (nearby_tile_terrain_type( 1, 0) == TILETYPE_DESERT), 1),
+    STORE_TEMP( LOAD_TEMP(1) + (LOAD_TEMP(1) == 0) * 4512 * (nearby_tile_terrain_type(-1, 0) == TILETYPE_DESERT), 1),
+    STORE_TEMP( LOAD_TEMP(1) + (LOAD_TEMP(1) == 0) * 4512 * (nearby_tile_terrain_type( 0, 1) == TILETYPE_DESERT), 1),
+    STORE_TEMP( LOAD_TEMP(1) + (LOAD_TEMP(1) == 0) * 4512 * (nearby_tile_terrain_type( 0,-1) == TILETYPE_DESERT), 1),
+    STORE_TEMP( LOAD_TEMP(1) + (LOAD_TEMP(1) == 0) * GROUNDSPRITE_NORMAL, 1),
+    STORE_TEMP(terrain_type == TILETYPE_SNOW   ? GROUNDSPRITE_SNOW : LOAD_TEMP(1), 1),
+    STORE_TEMP(snowline_height == 0xFF ? 0xFF : nearby_tile_height(0,0) - snowline_height, 127),
+    STORE_TEMP((LOAD_TEMP(127) == -1) ? GROUNDSPRITE_SNOW_1_4 : LOAD_TEMP(1), 1),
+    STORE_TEMP((LOAD_TEMP(127) ==  0) ? GROUNDSPRITE_SNOW_2_4 : LOAD_TEMP(1), 1),
+    STORE_TEMP((LOAD_TEMP(127) ==  1) ? GROUNDSPRITE_SNOW_3_4 : LOAD_TEMP(1), 1)
+        ]) {
+    switch_Medium_House_Shop_15_view;
+}
+
+//calculate ground sprite for purchase menu
+switch (FEAT_OBJECTS, SELF, switch_Medium_House_Shop_15_purchase, view) {
+    1:  spritelayout_Medium_House_Shop_15_view2_purchase;
+    2:  spritelayout_Medium_House_Shop_15_view3_purchase;
+    3:  spritelayout_Medium_House_Shop_15_view4_purchase;
+    spritelayout_Medium_House_Shop_15_view1_purchase;
+}
+
+switch (FEAT_OBJECTS, SELF, switch_add_text_Medium_House_Shop_15, view) {
+1: string(STR_Medium_House_Shop_15_purchase_view2);
+2: string(STR_Medium_House_Shop_15_purchase_view3);
+3: string(STR_Medium_House_Shop_15_purchase_view4);
+default: string(STR_Medium_House_Shop_15_purchase_view1);
+}
+
+item (FEAT_OBJECTS, Medium_House_Shop_15, 214) {
+    property {
+        class: "MESH";
+        classname: string(STR_MESH);
+        name: string(STR_Medium_House_Shop_15);
+        climates_available: ALL_CLIMATES;
+        size: [3,3];
+        build_cost_multiplier: 0;
+        remove_cost_multiplier: 0;
+        introduction_date: date(1700,1,1);
+        end_of_life_date: 0xFFFFFFFF;
+        object_flags: bitmask(OBJ_FLAG_ALLOW_BRIDGE, OBJ_FLAG_ON_WATER, OBJ_FLAG_DRAW_WATER, OBJ_FLAG_ANYTHING_REMOVE, OBJ_FLAG_REMOVE_IS_INCOME);
+        height: 0;
+        num_views: 4;
+     }
+    graphics {
+        default: switch_Medium_House_Shop_15_object;
+        purchase: switch_Medium_House_Shop_15_purchase;
+        additional_text: switch_add_text_Medium_House_Shop_15;
       }
 }
 /////////////////////////////////////////////////////////////////
